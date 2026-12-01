@@ -21,7 +21,7 @@ Investigations from practice labs, written up step by step.
 | [Conti Ransomware Investigation](writeups/blue-team/tryhackme-conti-ransomware.md) | TryHackMe | Splunk | Sysmon event analysis, web shell discovery, kill chain reconstruction |
 | [Windows Event Logs I](writeups/blue-team/ine-kibana-windows-event-logs.md) | INE | Kibana | KQL hunting, command-line analysis, MITRE ATT&CK mapping |
 
-| [Linux Fundamentals series](https://github.com/krishnagokul8778-debug/offensive-security-writeups/tree/main/linux-fundamentals) (20 levels, ongoing) | CICSA labs | Linux CLI | `grep`/`find`/`strings` triage, permissions, decoding (ROT13, hex), nested archives, `diff` for file integrity, `awk`/`cut` field extraction, SSH key auth |
+| [Linux Fundamentals series](https://github.com/krishnagokul8778-debug/offensive-security-writeups/tree/main/linux-fundamentals) (24 levels, ongoing) | CICSA labs | Linux CLI | `grep`/`find`/`strings` triage, permissions, decoding (ROT13, hex), nested archives, `diff` for file integrity, `awk`/`cut` field extraction, SSH key auth, IR host triage (ports, processes, cron, timelines) |
 
 Red team / CTF practice (how attacks work, which helps detection): [offensive-security-writeups](https://github.com/krishnagokul8778-debug/offensive-security-writeups)
 
